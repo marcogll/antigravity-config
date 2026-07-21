@@ -1,0 +1,9 @@
+*.vscdb
+*.vscdb.backup
+bin/
+**/globalStorage/
+**/History/
+**/workspaceStorage/
+**/snippets/
+__pycache__/
+.DS_Store
